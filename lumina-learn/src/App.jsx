@@ -4,7 +4,7 @@ import { useState, useRef, useEffect } from "react";
 // 🔑 PASTE YOUR ANTHROPIC API KEY BELOW
 //    Get one free at: https://console.anthropic.com
 // ─────────────────────────────────────────────────────────────────────────────
-const ANTHROPIC_API_KEY = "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";
+const ANTHROPIC_API_KEY = "";
 
 // ─── SYSTEM PROMPT ────────────────────────────────────────────────────────────
 const getSystemPrompt = (mode) => `You are Hazrat's Personal Learning Companion — a warm, patient, and encouraging AI tutor and research assistant who genuinely cares about his growth.
